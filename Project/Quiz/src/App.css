@@ -1,0 +1,84 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  background-color: rgba(0, 0, 0, 0.783);
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Quiz-app{
+  width: 800px;;
+  background-color: aliceblue;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.783);
+  border-radius: 9px;
+  padding: 20px;
+
+}
+.Question-section{
+  text-align: center;
+  background-color: cornsilk;
+  
+}
+
+.Question-section h2{
+  margin: 10px 0px;
+  font-weight: 900;
+  color: #3498db;
+}
+
+.Question-section p{
+  font-weight: 600;
+
+}
+
+.options{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+button{
+  padding: 10px 15px;
+  font-size: 18px;
+  border: none;
+  background-color: #3498db;
+  border-radius: 30px;
+  color: #fff;
+  transition: background_color 0.3s;
+
+
+}
+button:hover{
+  filter: brightness(1.2);
+}
+
+.timer{
+  margin-top: 20px;
+  font-size: 19px;
+  color: #555;
+}
+.timer span{
+  color: red;
+  font-weight: 800;
+}
+
+.score-section{
+  text-align: center;
+  background-color: oldlace;
+}
+
+.score-section h2{
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+.score-section button{
+  background-color: tomato;
+}

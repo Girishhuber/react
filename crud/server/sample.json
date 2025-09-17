@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav ",
+    "age": 25,
+    "city": "Mumbai"
+  },
+  {
+    "id": 2,
+    "name": "Riya",
+    "age": 30,
+    "city": "Ahmedabad"
+  },
+  {
+    "id": 3,
+    "name": "Aaditya",
+    "age": 28,
+    "city": "Delhi"
+  },
+  {
+    "id": 4,
+    "name": "Sanya Kapoor",
+    "age": 22,
+    "city": "Bangalore"
+  },
+  {
+    "id": 5,
+    "name": "Vikram Singh",
+    "age": 35,
+    "city": "Jaipur"
+  },
+  {
+    "id": 7,
+    "name": "Rohan",
+    "age": 32,
+    "city": "Chennai"
+  },
+  {
+    "id": 9,
+    "name": "Arjun Reddy",
+    "age": 24,
+    "city": "Telangana"
+  },
+  {
+    "id": 1756562612400,
+    "name": "Aamen",
+    "age": "28",
+    "city": "Salem"
+  },
+  {
+    "id": 1756562920510,
+    "name": "Mike",
+    "age": "25",
+    "city": "Tokyo"
+  }
+]

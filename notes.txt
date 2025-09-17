@@ -1,0 +1,24 @@
+what is usestate-usestate is used to update the value of defined states whenever
+it gets changed
+
+useeffect-whenever a state is changed or whenever it is mounted
+a particular func needs to executed
+
+
+what is usecontext?
+usecontext is a react hook for accessing shared values across components without manually passing props through each level
+
+
+export const cartcontext = createContext
+
+what is ueseReducer?
+used for handling complex states
+usereducer(resucer,initialArg,init?  )
+
+useRef - stores a refrence that does not cause re-ernders when its value changes,
+it helps component remm=ember some changes
+
+common uses:
+accessing or interacting dom elements
+managing focus,animation and transition
+handling times and intervals

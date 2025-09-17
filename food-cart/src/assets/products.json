@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Margherita Pizza",
+    "image": "https://cdn.loveandlemons.com/wp-content/uploads/2019/09/margherita-pizza.jpg",
+    "price": 8.99,
+    "ftype": "Veg",
+    "shop_name": "Pizza Corner"
+  },
+  {
+    "id": 2,
+    "name": "Cheeseburger",
+    "image": "https://th.bing.com/th/id/OIP.XULephKEEE5Obq11QTSTiQHaE8?w=239&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7",
+    "price": 5.49,
+    "ftype": "Non-Veg",
+    "shop_name": "Burger Hub"
+  },
+  {
+    "id": 3,
+    "name": "Chicken Biryani",
+    "image": "https://th.bing.com/th/id/OIP.2iWS4NJfB5y_mu30Nsq_bwHaHa?w=193&h=194&c=7&r=0&o=5&dpr=1.3&pid=1.7",
+    "price": 7.99,
+    "ftype": "Non-Veg",
+    "shop_name": "Biryani House"
+  },
+  {
+    "id": 4,
+    "name": "Pasta Carbonara",
+    "image": "https://th.bing.com/th/id/OIP.K3ZD6PUkv0zl_77TC8PDPQHaLH?w=186&h=279&c=7&r=0&o=5&dpr=1.3&pid=1.7",
+    "price": 9.49,
+    "ftype": "Non-Veg",
+    "shop_name": "Pasta Palace"
+  },
+  {
+    "id": 5,
+    "name": "Caesar Salad",
+    "image": "https://th.bing.com/th/id/OIP.V3PBpJ34-OZB9aEeGM9cWQHaLH?w=186&h=279&c=7&r=0&o=5&dpr=1.3&pid=1.7",
+    "price": 4.99,
+    "ftype": "Veg",
+    "shop_name": "Salad Stop"
+  },
+  {
+    "id": 6,
+    "name": "Grilled Sandwich",
+    "image": "https://th.bing.com/th/id/OIP.ofDeLPuUjaZLenDpMD1sYgHaFj?w=251&h=188&c=7&r=0&o=5&dpr=1.3&pid=1.7",
+    "price": 3.99,
+    "ftype": "Veg",
+    "shop_name": "Sandwich Shack"
+  },
+  {
+    "id": 7,
+    "name": "Tandoori Chicken",
+    "image": "https://sinfullyspicy.com/wp-content/uploads/2014/07/1200-by-1200-images-2.jpg",
+    "price": 10.99,
+    "ftype": "Non-Veg",
+    "shop_name": "Grill House"
+  },
+  {
+    "id": 8,
+    "name": "Chocolate Cake",
+    "image": "https://th.bing.com/th/id/OPAC.fCMLAgfcR4ZJKQ474C474?w=160&h=160&rs=1&o=5&dpr=1.3&pid=21.1",
+    "price": 6.49,
+    "ftype": "Veg",
+    "shop_name": "Bakery Delight"
+  },
+  {
+    "id": 9,
+    "name": "Sushi Platter",
+    "image": "https://th.bing.com/th/id/OIP.cJVfIiy5rPJcEAwR_HD4AAHaFz?w=214&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7",
+    "price": 12.99,
+    "ftype": "Non-Veg",
+    "shop_name": "Sushi Express"
+  },
+  {
+    "id": 10,
+    "name": "Mango Smoothie",
+    "image": "https://th.bing.com/th/id/OIP.jKBHjbgYGiHT7VlAWaadnQHaHa?rs=1&pid=ImgDetMain",
+    "price": 4.49,
+    "ftype": "Veg",
+    "shop_name": "Smoothie Corner"
+  }
+]
